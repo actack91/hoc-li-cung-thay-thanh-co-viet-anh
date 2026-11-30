@@ -77,4 +77,12 @@ G10-05: xác nhận Pages run 36984238890 thành công; link ?grade=10 đã ch�
 - [x] R10-01 — Áp dụng hiệu chỉnh đã được giáo viên xác nhận; giữ lý thuyết và đổi số bài tính.
 - [x] R10-02 — Thêm Đề tham khảo 01/02, mỗi đề 24 câu/ý chấm và hai bài tự luận chỉ tham khảo.
 - [x] R10-03 — 15 nhóm test đạt, trình duyệt hoàn thành hai đề 24/24; tự luận không nhập, không tính điểm.
-- [ ] R10-04 — Xác nhận hai đề trên website công khai.
+- [x] R10-04 — Xác nhận hai đề trên website công khai. Pages run 37452814989 thành công, commit 37ebcd3. Đã mở tự luận không có ô nhập và chấm câu đề 01, tải lại giữ phản hồi.
+
+## Ôn tập cuối học kì I lớp 12 — 30/11/2026
+
+- [x] HK1-01 — Nhập đủ 36 câu phần I, giữ thứ tự A–D; đối chiếu bản Word render trang 1–4 và bảng đáp án giáo viên. Khôi phục 8 công thức nhúng, phân số, chỉ số, số mũ. Câu 29 là C.
+- [x] HK1-02 — Thêm trạm Ôn tập cuối học kì I lớp 12; giữ nguyên các mã cũ, khoá lưu tiến độ và phạm vi tổng hợp 12 câu.
+- [x] HK1-03 — 17 nhóm kiểm thử Node đạt; trình duyệt hoàn thành 36/36, reload giữ phản hồi, không lỗi console; mobile 390px không tràn ngang.
+- [ ] HK1-04 — Tải cập nhật lên GitHub, bật lại Pages và kiểm tra link công khai.
+- [ ] HK1-05 — Giáo viên/học sinh thử bản mới trên thiết bị thực tế.

@@ -56,3 +56,7 @@ Mục lớp 12: https://actack91.github.io/vat-li-cung-thay-quang/?grade=12
 ## Đề tham khảo 01 và 02 lớp 10
 
 Hai thẻ trong mục lớp 10, biên soạn từ đề lẻ/chẵn 2025 với số liệu tính toán mới, giữ nguyên lý thuyết. Mỗi đề chấm 24 câu/ý của phần I–III. Phần IV chỉ có đáp án tham khảo, không yêu cầu nhập hoặc tính điểm; mở qua nút Xem tự luận hoặc sau khi hoàn thành đề. Tệp `references10.js` cần xuất bản cùng `app.js` và `graphics10.js`. Tổng hợp 12 câu giữ phạm vi ba trạm cũ; mã câu và tiến độ cũ được giữ.
+
+## Ôn tập cuối học kì I lớp 12
+
+Chọn **Lớp 12 → Ôn tập cuối học kì I → Vào trạm**. Đề gồm đủ 36 câu phần I theo tài liệu của thầy Quang, giữ thứ tự câu và phương án, chấm theo bảng đáp án thầy cung cấp. Có giải thích ngắn, lưu tiến độ và luyện lại câu sai. Ngân hàng mới ở `final12.js`, cần xuất bản cùng `app.js`. Lượt tổng hợp vẫn chọn từ ba trạm nhiệt học ban đầu. Không công khai tệp Word gốc hay phần II.

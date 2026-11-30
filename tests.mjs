@@ -77,3 +77,20 @@ test('đề tham khảo: tính độc lập kết quả mới, đồ thị âm, 
 });
 
 test("tự luận chỉ tham khảo và không nằm trong ngân hàng chấm",()=>{assert.equal(references10.filter(q=>q.section==='IV').length,0);assert.equal(essays10.ref01.length,2);assert.equal(essays10.ref02.length,2);assert.match(essays10.ref01[0].solution,/1100 m/);assert.match(essays10.ref02[0].solution,/1,8 km/);assert.match(essays10.ref01[1].solution,/40 s/);assert.match(essays10.ref02[1].solution,/50 s/);});
+
+import {final12,finalTopics12} from './final12.js';
+test('cuối học kì I: đủ 36 câu theo thứ tự và đúng bảng đáp án giáo viên',()=>{
+ const key='C D A B B C C B A D A D D D D A D C D D A B B C B D A A C D D D C C B C'.split(' ');
+ assert.equal(final12.length,36);
+ final12.forEach((q,i)=>{assert.equal(q.id,`12hk1q${String(i+1).padStart(2,'0')}`);assert.equal(q.options.length,4);assert.equal(q.answer,key[i].charCodeAt(0)-65);assert.ok(finalTopics12[q.topic]);assert.ok(q.prompt&&q.explanation);q.options.forEach((_,j)=>assert.equal(isCorrect(q,j),j===q.answer));});
+ assert.equal(new Set([...questions,...questions10,...questions12,...references10,...final12].map(q=>q.id)).size,193);
+});
+test('cuối học kì I: công thức nhúng, số mũ và chỉ số không mất khi nhập',()=>{
+ assert.match(final12[1].options[1],/CuSO<sub>4<\/sub>/);
+ assert.match(final12[13].prompt,/ΔT/);
+ assert.match(final12[13].options[1],/c<sup>2<\/sup>/);
+ assert.match(final12[13].options[2],/ΔT<sup>2<\/sup>/);
+ assert.equal(final12[16].options[0],'0 °C');assert.equal(final12[16].options[2],'273 °C');
+ assert.match(final12[22].options[3],/T<sub>1/);
+ assert.equal(final12[28].answer,2);
+});

@@ -56,3 +56,9 @@
 ## Hai đề tham khảo lớp 10 — 06/10/2026
 
 15 nhóm kiểm thử đạt. Trình duyệt local chạy hết đề 01 và 02, mỗi đề 24/24 đúng; nhập số âm và dấu phẩy; tải lại kết quả giữ nguyên. Trang tự luận không có ô nhập, không tính vào điểm. Đã xem đồ thị số liệu mới của đề 02, không lỗi console. Tổng hợp vẫn lấy 4 câu từ mỗi trạm cũ, không tăng thành 20 câu do thêm hai đề.
+
+Xác nhận công khai: Pages run 37452814989 thành công, commit 37ebcd3. Hai thẻ hiện trên lớp 10; mở tự luận đề 02 không có ô nhập; câu đề 01 được chấm đúng và giữ phản hồi sau tải lại.
+
+## 30/11/2026 — Đề cuối học kì I lớp 12
+
+17/17 nhóm test Node đạt. Đã chơi toàn bộ 36 câu trên trình duyệt cục bộ, đúng 36/36 (360 điểm thưởng). Reload sau câu 1 giữ đáp án và điểm. Console không ghi nhận lỗi. Màn hình 390×844 hiển thị công thức/số mũ; document scrollWidth = clientWidth = 390. Tiến độ 37 câu lớp 12 cũ vẫn đọc được. Bảng đáp án 36 câu khớp yêu cầu; câu 29 C được thầy xác nhận. Phần II và DOCX nguồn không đưa lên kho. Xác nhận công khai và thử học sinh chưa hoàn thành tại thời điểm kiểm thử này.
