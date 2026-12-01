@@ -408,7 +408,7 @@ export const semester10 = [
 ];
 export const semesterTopics10 = {
   "final10": {
-    "name": "Ôn tập học kì I · Đề lẻ 2025",
+    "name": "Ôn tập học kì I",
     "tag": "12 TRẮC NGHIỆM · 2 ĐÚNG–SAI · 4 TRẢ LỜI NGẮN",
     "icon": "✦",
     "desc": "Ba phần liên tiếp: chuyển động biến đổi, rơi tự do, tổng hợp và phân tích lực, các định luật Newton. Câu hỏi diễn đạt mới, hình vẽ mới; dữ kiện và đáp án giữ nguyên."
