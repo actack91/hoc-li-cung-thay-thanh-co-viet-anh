@@ -411,6 +411,8 @@ export const semesterTopics10 = {
     "name": "Ôn tập học kì I",
     "tag": "12 TRẮC NGHIỆM · 2 ĐÚNG–SAI · 4 TRẢ LỜI NGẮN",
     "icon": "✦",
-    "desc": "Ba phần liên tiếp: chuyển động biến đổi, rơi tự do, tổng hợp và phân tích lực, các định luật Newton. Câu hỏi diễn đạt mới, hình vẽ mới; dữ kiện và đáp án giữ nguyên."
+    "desc": "Ba phần trắc nghiệm và câu 1 tự luận phần IV: chuyển động biến đổi, rơi tự do, tổng hợp và phân tích lực, các định luật Newton. Câu hỏi diễn đạt mới, hình vẽ mới; dữ kiện và đáp án giữ nguyên."
   }
 };
+
+export const semesterEssays10 = {"final10": [{"title": "Câu 1 · Xe đẩy chịu hai lực", "context": "Một xe đẩy khối lượng 6 kg đang chạy thẳng sang phải với tốc độ 8 m/s trên mặt phẳng ngang. Hai lực nằm ngang F₁ và F₂ cùng có độ lớn 8 N tác dụng lên xe: F₁ hướng sang phải, F₂ hướng sang trái. Bỏ qua ma sát và lực cản không khí.<br><br>a) Xe đang thực hiện loại chuyển động nào?<br>b) Nếu F₁ đột ngột mất đi, còn F₂ giữ nguyên, xe đi thêm bao nhiêu mét từ thời điểm đó đến khi dừng lại?", "image": "hk10-cart.svg", "solution": "a) Hai lực cân bằng nên hợp lực bằng 0, gia tốc bằng 0. Xe tiếp tục chuyển động thẳng đều sang phải với vận tốc 8 m/s.<br><br>b) Chọn chiều dương sang phải. Khi F₁ mất đi: a = −F₂/m = −8/6 = −4/3 m/s². Xe chuyển động chậm dần đều đến khi dừng.<br>Dùng v² − v₀² = 2as với v = 0: s = (0 − 8²)/(2 × (−4/3)) = <b>24 m</b>."}]};
