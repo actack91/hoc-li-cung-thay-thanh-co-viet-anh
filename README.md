@@ -1,6 +1,6 @@
-# Vật Lí cùng thầy Quang
+# Học Lí cùng thầy Thành - cô Việt Anh
 
-**[Mở website ôn tập](https://actack91.github.io/vat-li-cung-thay-quang/)**
+**[Mở website ôn tập](https://actack91.github.io/hoc-li-cung-thay-thanh-co-viet-anh/)**
 
 Bản ôn tập cấp tốc Dao động điều hoà lớp 11. Web tĩnh HTML/CSS/JavaScript, không cần cài thư viện hoặc có máy chủ ứng dụng.
 
@@ -36,7 +36,7 @@ Không đưa mật khẩu, khoá bí mật hoặc dữ liệu học sinh vào kh
 
 ## Lớp 10
 
-Chọn Lớp 10 trên thanh chọn lớp hoặc dùng [đường dẫn lớp 10](https://actack91.github.io/vat-li-cung-thay-quang/?grade=10).
+Chọn Lớp 10 trên thanh chọn lớp hoặc dùng [đường dẫn lớp 10](https://actack91.github.io/hoc-li-cung-thay-thanh-co-viet-anh/?grade=10).
 
 - La bàn dịch chuyển: 12 câu.
 - Chặng đua tốc độ: 8 câu.
@@ -49,7 +49,7 @@ Nội dung lớp 10 nằm trong questions10.js; hình vẽ tại graphics10.js. 
 
 ## Lớp 12 — Nhiệt học
 
-Mục lớp 12: https://actack91.github.io/vat-li-cung-thay-quang/?grade=12
+Mục lớp 12: https://actack91.github.io/hoc-li-cung-thay-thanh-co-viet-anh/?grade=12
 
 37 câu/ý theo đề 7101: 20 lựa chọn, 12 đúng–sai, 5 nhập số; ba trạm và tổng hợp 12 câu. Dữ kiện từng ý đầy đủ, có gợi ý và lời giải. Tiến độ dùng khoá `quang-physics-12-v1`, độc lập hai lớp cũ. Ngân hàng ở `questions12.js`. Không tải đề Word gốc lên kho công khai.
 
@@ -63,4 +63,6 @@ Chọn **Lớp 12 → Ôn tập cuối học kì I → Vào trạm**. Đề gồ
 
 ## Phần II cuối học kì I — đúng–sai
 
-Chọn **Lớp 12 → Cuối học kì I · Đúng–sai**. Gồm 8 câu, mỗi câu 4 ý; luyện từng ý với dữ kiện chung và hình đi kèm. Chấm theo đáp án giáo viên ngày 01/12/2026. Tệp mới: `truefalse12.js` và `hk1-tf-1.png`, `hk1-tf-3.png`, `hk1-tf-6.png`, `hk1-tf-8.png`. Phần I vẫn đủ 36 câu. Phần II được công khai theo yêu cầu bổ sung; tệp Word nguồn vẫn không tải lên.
+Chọn **Lớp 12 → Ôn tập cuối học kì I**. Gồm 8 câu, mỗi câu 4 ý; luyện từng ý với dữ kiện chung và hình đi kèm. Chấm theo đáp án giáo viên ngày 01/12/2026. Tệp mới: `truefalse12.js` và `hk1-tf-1.png`, `hk1-tf-3.png`, `hk1-tf-6.png`, `hk1-tf-8.png`. Phần I vẫn đủ 36 câu. Phần II được công khai theo yêu cầu bổ sung; tệp Word nguồn vẫn không tải lên.
+
+Hai phần cuối học kì I đã gộp thành một lượt: 36 câu trắc nghiệm nối tiếp 32 ý đúng–sai, dùng semester12.js.
