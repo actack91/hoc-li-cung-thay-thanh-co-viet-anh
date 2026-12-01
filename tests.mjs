@@ -94,3 +94,11 @@ test('cuối học kì I: công thức nhúng, số mũ và chỉ số không m�
  assert.match(final12[22].options[3],/T<sub>1/);
  assert.equal(final12[28].answer,2);
 });
+
+import {truefalse12,tfTopics12} from './truefalse12.js';
+test('phần II cuối kì: 8 câu, 32 ý đúng thứ tự và đáp án thầy cung cấp',()=>{
+ const keys=['DSDS','DSDD','SDSS','DDDS','DDSS','SDSD','DSSD','DDDS'];assert.equal(truefalse12.length,32);
+ truefalse12.forEach((q,i)=>{const n=Math.floor(i/4)+1;assert.equal(q.id,`12hk2q${n}${'abcd'[i%4]}`);assert.equal(q.answer,keys[n-1][i%4]==='D'?0:1);assert.ok(tfTopics12[q.topic]);assert.ok(q.context&&q.explanation);assert.equal(isCorrect(q,q.answer),true);assert.equal(isCorrect(q,1-q.answer),false);assert.equal(!!q.image,[1,3,6,8].includes(n));});
+ assert.equal(new Set([...questions,...questions10,...questions12,...references10,...final12,...truefalse12].map(q=>q.id)).size,225);
+ assert.equal(55000/25000,2.2);assert.equal(2.2/.2,11);assert.ok(Math.abs(2.4/.5-2.4/1.5-3.2)<1e-12);
+});

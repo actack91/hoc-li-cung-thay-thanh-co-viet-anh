@@ -62,3 +62,8 @@ Xác nhận công khai: Pages run 37452814989 thành công, commit 37ebcd3. Hai 
 ## 30/11/2026 — Đề cuối học kì I lớp 12
 
 17/17 nhóm test Node đạt. Đã chơi toàn bộ 36 câu trên trình duyệt cục bộ, đúng 36/36 (360 điểm thưởng). Reload sau câu 1 giữ đáp án và điểm. Console không ghi nhận lỗi. Màn hình 390×844 hiển thị công thức/số mũ; document scrollWidth = clientWidth = 390. Tiến độ 37 câu lớp 12 cũ vẫn đọc được. Bảng đáp án 36 câu khớp yêu cầu; câu 29 C được thầy xác nhận. Phần II và DOCX nguồn không đưa lên kho. Xác nhận công khai và thử học sinh chưa hoàn thành tại thời điểm kiểm thử này.
+
+Xác nhận công khai: Pages run 46380608667 thành công (commit 0a792b5). Đã sửa lỗi upload cắt ngắn app.js bằng bản tải lại có checksum khớp local tại commit 07bb290 và thêm phiên bản app.js?v=20261130b để tránh cache cũ. Trang công khai hiển thị đề 36 câu; câu 1 đáp án C được 10 điểm và reload giữ phản hồi. Chưa có phản hồi thử học sinh cho đề mới.
+
+## 01/12/2026 — Phần II cuối học kì I
+18 nhóm test đạt; 32/32 ý đúng theo bảng giáo viên. Đã chơi hết 32 ý trên trình duyệt, reload giữ phản hồi, không lỗi console. Hình gốc được trích từ Word cho câu 1, 3, 6, 8. Đồ thị ở 390px không tràn ngang. Chưa đánh dấu thử học sinh hoàn thành.

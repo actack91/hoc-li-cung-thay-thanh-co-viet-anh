@@ -84,5 +84,15 @@ G10-05: xác nhận Pages run 36984238890 thành công; link ?grade=10 đã ch�
 - [x] HK1-01 — Nhập đủ 36 câu phần I, giữ thứ tự A–D; đối chiếu bản Word render trang 1–4 và bảng đáp án giáo viên. Khôi phục 8 công thức nhúng, phân số, chỉ số, số mũ. Câu 29 là C.
 - [x] HK1-02 — Thêm trạm Ôn tập cuối học kì I lớp 12; giữ nguyên các mã cũ, khoá lưu tiến độ và phạm vi tổng hợp 12 câu.
 - [x] HK1-03 — 17 nhóm kiểm thử Node đạt; trình duyệt hoàn thành 36/36, reload giữ phản hồi, không lỗi console; mobile 390px không tràn ngang.
-- [ ] HK1-04 — Tải cập nhật lên GitHub, bật lại Pages và kiểm tra link công khai.
+- [x] HK1-04 — Đã xuất bản và mở lại Pages main/root. Run 46380608667 thành công, commit 0a792b5; trên link công khai mở đề 36 câu, chấm câu 1 đúng và reload giữ phản hồi.
 - [ ] HK1-05 — Giáo viên/học sinh thử bản mới trên thiết bị thực tế.
+
+## Phần II cuối học kì I — 01/12/2026
+
+- [x] HK2-01 — Nhập 8 câu / 32 ý a–d, đầy đủ dữ kiện chung, bốn hình gốc và đáp án giáo viên: ĐSĐS / ĐSĐĐ / SĐSS / ĐĐĐS / ĐĐSS / SĐSĐ / ĐSSĐ / ĐĐĐS.
+- [x] HK2-02 — Thêm mục đúng–sai riêng, giữ nguyên phần I và phạm vi tổng hợp; 18 nhóm kiểm thử Node đạt.
+- [x] HK2-03 — Chơi hết 32 ý trên trình duyệt; kiểm tra ảnh, lưu tiến độ và điện thoại.
+- [ ] HK2-04 — Xuất bản và xác nhận trên link công khai.
+- [ ] HK2-05 — Học sinh chơi thử và phản hồi thực tế.
+
+HK2-03: trình duyệt hoàn thành 32/32 ý, reload giữ phản hồi, không lỗi console; đồ thị câu 3 ở 390px tải đủ và không tràn ngang.

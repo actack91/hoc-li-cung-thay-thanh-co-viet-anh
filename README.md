@@ -60,3 +60,7 @@ Hai thẻ trong mục lớp 10, biên soạn từ đề lẻ/chẵn 2025 với s
 ## Ôn tập cuối học kì I lớp 12
 
 Chọn **Lớp 12 → Ôn tập cuối học kì I → Vào trạm**. Đề gồm đủ 36 câu phần I theo tài liệu của thầy Quang, giữ thứ tự câu và phương án, chấm theo bảng đáp án thầy cung cấp. Có giải thích ngắn, lưu tiến độ và luyện lại câu sai. Ngân hàng mới ở `final12.js`, cần xuất bản cùng `app.js`. Lượt tổng hợp vẫn chọn từ ba trạm nhiệt học ban đầu. Không công khai tệp Word gốc hay phần II.
+
+## Phần II cuối học kì I — đúng–sai
+
+Chọn **Lớp 12 → Cuối học kì I · Đúng–sai**. Gồm 8 câu, mỗi câu 4 ý; luyện từng ý với dữ kiện chung và hình đi kèm. Chấm theo đáp án giáo viên ngày 01/12/2026. Tệp mới: `truefalse12.js` và `hk1-tf-1.png`, `hk1-tf-3.png`, `hk1-tf-6.png`, `hk1-tf-8.png`. Phần I vẫn đủ 36 câu. Phần II được công khai theo yêu cầu bổ sung; tệp Word nguồn vẫn không tải lên.
