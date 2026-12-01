@@ -67,3 +67,8 @@ Xác nhận công khai: Pages run 46380608667 thành công (commit 0a792b5). Đ�
 
 ## 01/12/2026 — Phần II cuối học kì I
 18 nhóm test đạt; 32/32 ý đúng theo bảng giáo viên. Đã chơi hết 32 ý trên trình duyệt, reload giữ phản hồi, không lỗi console. Hình gốc được trích từ Word cho câu 1, 3, 6, 8. Đồ thị ở 390px không tràn ngang. Chưa đánh dấu thử học sinh hoàn thành.
+
+## Làm mới đề học kì I — 01/12/2026
+- Diễn đạt lại 92 câu/ý của lớp 10 và 12; đối chiếu tự động xác nhận mã câu, lựa chọn, đáp án, đơn vị và dung sai không đổi.
+- Thay toàn bộ 10 hình bằng SVG tự vẽ; kiểm tra trực quan toàn bộ hình và cấu trúc XML.
+- 18 nhóm kiểm thử hiện có đều đạt.

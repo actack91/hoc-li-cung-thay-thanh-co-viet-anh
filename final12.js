@@ -12,7 +12,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Biết p là áp suất chất khí. V là thể tích khí, N là số phân tử khí, m là khối lượng phân tử khí,  ρ là khối lượng riêng của chất khí,  <span style=\"text-decoration:overline\">v<sup>2</sup></span> là giá trị trung bình của bình phương tốc độ phân tử khí,  μ là mật độ phân tử khí. Công thức nào sau đây là công thức tính áp suất chất khí theo mô hình động học phân tử chất khí?",
+    "prompt": "Theo thuyết động học phân tử, biểu thức nào cho áp suất p của một lượng khí? Kí hiệu V là thể tích, N là số phân tử, m là khối lượng một phân tử, ρ là khối lượng riêng, μ là mật độ phân tử và <span style=\"text-decoration:overline\">v<sup>2</sup></span> là trung bình bình phương tốc độ phân tử.",
     "options": [
       "p=(1)/(3)Nm<span style=\"text-decoration:overline\">v<sup>2</sup></span>",
       "p=(1)/(3)(ρ<span style=\"text-decoration:overline\">v<sup>2</sup></span>)/(V)",
@@ -29,7 +29,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Hiện tượng nào sau đây không phải do chuyển động không ngừng của các nguyên tử, phân tử gây ra?",
+    "prompt": "Trong bốn hiện tượng dưới đây, hiện tượng nào không bắt nguồn từ sự chuyển động liên tục của nguyên tử, phân tử?",
     "options": [
       "Đường tan trong nước.",
       "Sự khuếch tán của CuSO<sub>4</sub> trong nước.",
@@ -46,7 +46,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Phát biểu nào sau đây là đúng khi nói về sự hóa hơi?",
+    "prompt": "Hãy chọn nhận xét đúng về quá trình chất lỏng hoá hơi.",
     "options": [
       "Chất lỏng có thể hóa hơi ở các nhiệt độ khác nhau.",
       "Với một chất lỏng nhất định, nhiệt độ sôi không phụ thuộc vào áp suất trên mặt thoáng.",
@@ -63,7 +63,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Khi một khối khí lý tưởng xác định được nén lại sao cho nhiệt độ của nó không thay đổi thì áp suất của khối khí trong quá trình nén đó sẽ",
+    "prompt": "Một lượng khí lí tưởng được nén trong khi nhiệt độ được giữ cố định. Áp suất của lượng khí ấy thay đổi như thế nào?",
     "options": [
       "giảm.",
       "tăng.",
@@ -80,7 +80,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Trong các tính chất sau, tính chất nào là của các phân tử chất khí?",
+    "prompt": "Đặc điểm nào dưới đây mô tả đúng các phân tử ở thể khí?",
     "options": [
       "Các phân tử ở rất gần nhau và sắp xếp một cách có trật tự.",
       "Các phân tử chuyển động hỗn loạn không ngừng",
@@ -97,7 +97,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Một vật được làm nóng trong điều kiện thể tích không đổi thì nội năng của vật",
+    "prompt": "Nếu nung nóng một vật mà không làm thay đổi thể tích, nội năng của vật sẽ biến đổi ra sao?",
     "options": [
       "giảm rồi tăng.",
       "giảm.",
@@ -114,7 +114,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Nhiệt lượng tỏa ra khi làm lạnh m (kg) nước từ nhiệt độ t<sup>∘</sup>C (t&gt;0) xuống 0<sup>∘</sup>C rồi đóng đông hoàn toàn thành đá ở 0<sup>∘</sup>C dưới áp suất tiêu chuẩn (biết nhiệt dung riêng của nước là c, nhiệt đông đặc riêng của nước là λ) được tính bằng công thức nào?",
+    "prompt": "Cho m kg nước ở t °C (t &gt; 0). Dưới áp suất tiêu chuẩn, nước được làm nguội đến 0 °C rồi đông đặc hoàn toàn ở nhiệt độ này. Với nhiệt dung riêng c và nhiệt đông đặc riêng λ, tổng nhiệt lượng nước toả ra được tính bằng biểu thức nào?",
     "options": [
       "Q=m(ct-λ)",
       "Q=m(λt+c)",
@@ -131,7 +131,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Khi ấn pittông từ từ xuống để nén khí trong một xilanh kín thì",
+    "prompt": "Từ từ đẩy pít-tông vào trong một xi lanh kín để nén lượng khí bên trong. Điều gì xảy ra với khối khí?",
     "options": [
       "áp suất khí giảm.",
       "áp suất khí tăng.",
@@ -148,7 +148,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Khi hai vật trao đổi nhiệt với nhau và đạt đến trạng thái cân bằng nhiệt thì",
+    "prompt": "Hai vật trao đổi nhiệt cho đến khi cân bằng nhiệt được thiết lập. Khi đó, đại lượng nào của chúng bằng nhau?",
     "options": [
       "nhiệt độ của hai vật bằng nhau.",
       "khối lượng của hai vật bằng nhau.",
@@ -165,7 +165,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Công thức nào sau đây mô tả đúng định luật I của nhiệt động lực học?",
+    "prompt": "Dùng quy ước A là công hệ nhận và Q là nhiệt lượng hệ nhận, hãy chọn biểu thức của định luật I nhiệt động lực học.",
     "options": [
       "ΔU=A-Q",
       "A=ΔU+Q",
@@ -182,7 +182,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Nguyên nhân gây ra áp suất của chất khí lên thành bình chứa là do",
+    "prompt": "Vì sao khí đựng trong bình tạo ra áp suất tác dụng lên thành bình?",
     "options": [
       "các phân tử khí chuyển động nhiệt va chạm liên tục vào thành bình từ mọi phía.",
       "sự nở vì nhiệt của bản thân vật liệu làm thành bình.",
@@ -199,7 +199,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Gọi p, V và  T lần lượt là áp suất, thể tích và nhiệt độ tuyệt đối của một khối khí lí tưởng xác định. Công thức nào sau đây mô tả đúng định luật Charles?",
+    "prompt": "Với một lượng khí lí tưởng cố định, kí hiệu áp suất, thể tích và nhiệt độ tuyệt đối lần lượt là p, V, T. Hệ thức nào thể hiện định luật Charles?",
     "options": [
       "pV= hằng số.",
       "(p)/(T)= hằng số.",
@@ -216,7 +216,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Gọi  k là hằng số Boltzmann,  T là nhiệt độ tuyệt đối. Động năng tịnh tiến trung bình của phân tử khí được xác định bởi công thức",
+    "prompt": "Ở nhiệt độ tuyệt đối T, động năng tịnh tiến trung bình của một phân tử khí liên hệ với hằng số Boltzmann k theo công thức nào?",
     "options": [
       "W<sub>d</sub>=(2)/(3)kT.",
       "W<sub>d</sub>=(2)/(3)kT<sup>2</sup>.",
@@ -233,7 +233,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Một vật có khối lượng m làm bằng chất có nhiệt dung riêng c. Muốn nhiệt độ của vật tăng ΔT thì nhiệt lượng cần thiết phải cung cấp là",
+    "prompt": "Cần truyền bao nhiêu nhiệt lượng để một vật khối lượng m, nhiệt dung riêng c tăng nhiệt độ thêm ΔT?",
     "options": [
       "Q = mcΔT/2",
       "Q = mc<sup>2</sup>ΔT.",
@@ -250,7 +250,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Nóng chảy là quá trình nào sau đây?",
+    "prompt": "Một chất trải qua sự nóng chảy khi chuyển thể theo chiều nào dưới đây?",
     "options": [
       "Chuyển từ thể lỏng sang thể rắn",
       "Chuyển từ thể khí sang thể lỏng",
@@ -267,7 +267,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Hiện tượng hoá hơi không được ứng dụng trong trường hợp nào sau đây?",
+    "prompt": "Trong các hoạt động và thiết bị sau, trường hợp nào không sử dụng sự hoá hơi?",
     "options": [
       "Rèn thép",
       "Sản xuất muối của diêm dân",
@@ -284,7 +284,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "&quot;Độ không tuyệt đối&quot; là nhiệt độ ứng với",
+    "prompt": "Giá trị nào dưới đây tương ứng với nhiệt độ không tuyệt đối?",
     "options": [
       "0 °C",
       "273 K.",
@@ -301,7 +301,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Khi nén đẳng nhiệt một lượng khí trong bình kín, mô tả nào sau đây là đúng?",
+    "prompt": "Một lượng khí được nén trong bình kín theo quá trình đẳng nhiệt. Cặp mô tả nào đúng về áp suất và nhiệt độ của khí?",
     "options": [
       "Áp suất giảm, nhiệt độ không đổi.",
       "Áp suất tăng, nhiệt độ tăng.",
@@ -318,7 +318,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Làm muối từ nước biển là ứng dụng của phương pháp bay hơi. Trong quá trình này:",
+    "prompt": "Diêm dân thu muối từ nước biển bằng cách cho bay hơi. Mô tả nào đúng với sự biến đổi trong quá trình này?",
     "options": [
       "Nước và muối đều biến thành hạt tiêu.",
       "Muối bay hơi, chỉ còn lại nước.",
@@ -335,7 +335,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Nội dung nào dưới đây không phải là tính chất của các phân tử khí?",
+    "prompt": "Hãy tìm đặc điểm không phù hợp với chuyển động và tính chất của các phân tử khí.",
     "options": [
       "Các phân tử khí va chạm vào thành bình gây ra áp suất.",
       "Chuyển động hỗn loạn, không ngừng.",
@@ -352,7 +352,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Trong quá trình rèn dao, thợ rèn nhúng lưỡi thép đang nóng đỏ vào chậu nước lạnh để làm nguội nhanh. Sự chuyển thể của nước khi tiếp xúc với lưỡi thép là quá trình",
+    "prompt": "Để làm nguội nhanh, người thợ nhúng lưỡi thép đỏ nóng vào nước lạnh. Nước tiếp xúc với thép có thể chuyển thể theo quá trình nào?",
     "options": [
       "hóa hơi.",
       "nóng chảy.",
@@ -369,7 +369,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Trong một xi lanh kín được cách nhiệt với môi trường, một khối khí xác định bị nén làm thể tích của khí giảm thì nội năng khí",
+    "prompt": "Nén một lượng khí trong xi lanh cách nhiệt hoàn toàn với môi trường khiến thể tích khí giảm. Nội năng của khí thay đổi thế nào?",
     "options": [
       "Có thể tăng hoặc giảm",
       "tăng lên",
@@ -386,7 +386,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Biểu thức nào sau đây không phù hợp với định luật Charles",
+    "prompt": "Với T là nhiệt độ tuyệt đối và t là nhiệt độ Celsius, hệ thức nào không biểu diễn đúng định luật Charles?",
     "options": [
       "V~T",
       "V~t.",
@@ -403,7 +403,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Điều kiện để hai vật ở trạng thái cân bằng nhiệt với nhau là",
+    "prompt": "Hai vật phải thoả mãn điều kiện nào dưới đây để cân bằng nhiệt với nhau?",
     "options": [
       "hai vật có cùng một khối lượng.",
       "hai vật được cấu tạo từ cùng một chất.",
@@ -420,7 +420,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Bị hơi nước ở 100<sup>0</sup>C gây bỏng thường nặng hơn bị cùng khối lượng nước ở 100<sup>0</sup>C gây bỏng. Nguyên nhân là hơi nước",
+    "prompt": "Cùng ở 100 °C và có cùng khối lượng, hơi nước thường gây bỏng nặng hơn nước lỏng. Đặc điểm nào của hơi nước giải thích điều này?",
     "options": [
       "truyền nhiệt chậm hơn nước.",
       "khi ngưng tụ còn tỏa thêm nhiệt.",
@@ -437,7 +437,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Trong quá trình chất khí truyền nhiệt và nhận công thì Q và A trong biểu thức ∆U=A+Q phải có giá trị:",
+    "prompt": "Một khối khí toả nhiệt ra ngoài đồng thời nhận công. Trong hệ thức ΔU = A + Q, dấu của Q và A phải là gì?",
     "options": [
       "Q &gt; 0 và A &gt; 0",
       "Q &lt; 0 và A &lt; 0",
@@ -454,7 +454,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Đối với một khối lượng khí lí tưởng nhất định, phát biểu nào sau đây đúng?",
+    "prompt": "Xét một lượng khí lí tưởng có khối lượng không đổi. Nhận xét nào sau đây về các biến đổi trạng thái là đúng?",
     "options": [
       "Không thể giảm áp suất và thể tích của khí trong khi giữ nhiệt độ của khí không đổi.",
       "Có thể tăng áp suất và thể tích của khí trong khi giữ nhiệt độ của khí không đổi.",
@@ -471,7 +471,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Gọi p là áp suất suất chất khí,  μ là mật độ của phân tử khí, m là khối lượng của phân tử chất khí,  <span style=\"text-decoration:overline\">v<sup>2</sup></span> là trung bình của bình phương tốc độ phân tử khí. Công thức nào sau đây mô tả đúng mối liên hệ giữa các đại lượng?",
+    "prompt": "Chọn hệ thức liên hệ áp suất khí p với mật độ phân tử μ, khối lượng mỗi phân tử m và trung bình bình phương tốc độ <span style=\"text-decoration:overline\">v<sup>2</sup></span>.",
     "options": [
       "p=(1)/(3)μm<span style=\"text-decoration:overline\">v<sup>2</sup></span>",
       "p=(3)/(2)μm<span style=\"text-decoration:overline\">v<sup>2</sup></span>.",
@@ -488,7 +488,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Xét một lượng khí xác định trong một bình kín. Nhận định nào sau đây sai khi nói về lượng khí đó?",
+    "prompt": "Một lượng khí được chứa trong bình kín. Phát biểu nào sau đây về lượng khí này không đúng?",
     "options": [
       "Các phân tử khí chuyển động hỗn loạn, không ngừng.",
       "Lượng khí chiếm đầy thể tích trong bình chứa.",
@@ -505,7 +505,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Nhận định nào sau đây là sai khi nói về nhiệt nóng chảy riêng (λ) của một chất?",
+    "prompt": "Đối với nhiệt nóng chảy riêng λ của một chất, nhận xét nào dưới đây là sai?",
     "options": [
       "Nhiệt nóng chảy riêng là nhiệt lượng cần cung cấp cho 1kg chất đó nóng chảy hoàn toàn ở nhiệt độ nóng chảy.",
       "Đơn vị của nhiệt nóng chảy riêng trong hệ SI là J/kg.",
@@ -522,7 +522,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Chọn phát biểu sai khi nói về quá trình đẳng tích (thể tích của khối khí được giữ không đổi) của một lượng khí nhất định?",
+    "prompt": "Một lượng khí thực hiện quá trình đẳng tích. Hãy chọn nhận định sai về quan hệ giữa áp suất và nhiệt độ tuyệt đối của khí.",
     "options": [
       "Thương số của áp suất và nhiệt độ tuyệt đối là một hằng số.",
       "Đồ thị mối liên hệ giữa áp suất và nhiệt độ tuyệt đối có dạng là đường thẳng.",
@@ -539,7 +539,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Một học sinh quan sát thấy khi dùng bơm tay để bơm xe đạp, sau một thời gian bơm thì phần đáy thân ống bơm nóng lên rõ rệt. Quá trình làm nóng đáy ống bơm diễn ra chủ yếu do",
+    "prompt": "Sau khi bơm xe đạp bằng bơm tay một lúc, học sinh thấy đáy ống bơm nóng lên. Nguyên nhân chủ yếu của sự tăng nhiệt độ này là gì?",
     "options": [
       "nhiệt từ vòi bơm lan truyền ngược lại thân bơm.",
       "ma sát giữa pít-tông và vách trong của ống bơm.",
@@ -556,7 +556,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Một lượng khí lí tưởng có khối lượng m, số mol n, khối lượng mol  μ, áp suất p, thể tích V và nhiệt độ T. Phương trình Clapeyron viết cho lượng khí này là",
+    "prompt": "Một lượng khí lí tưởng có khối lượng m, số mol n, khối lượng mol μ, áp suất p, thể tích V và nhiệt độ tuyệt đối T. Hãy chọn phương trình Clapeyron tương ứng.",
     "options": [
       "pV=μRT.",
       "pV=(n)/(m)RT.",
@@ -573,7 +573,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Nếu không có trao đổi nhiệt giữa hai vật khi chúng tiếp xúc với nhau thì hai vật phải có cùng",
+    "prompt": "Hai vật tiếp xúc nhau nhưng không có sự truyền nhiệt giữa chúng. Đại lượng nào của hai vật có giá trị bằng nhau?",
     "options": [
       "nội năng.",
       "nhiệt nóng chảy riêng.",
@@ -590,7 +590,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Trong thí nghiệm về chuyển động Brown của hạt phấn hoa trong chất lỏng cho thấy",
+    "prompt": "Chuyển động Brown của hạt phấn hoa lơ lửng trong chất lỏng cung cấp bằng chứng cho điều nào dưới đây?",
     "options": [
       "các hạt phấn hoa chuyển động nhiệt.",
       "các phân tử chất lỏng chuyển động nhiệt.",
@@ -607,7 +607,7 @@ export const final12 = [
     "topic": "final1",
     "section": "I",
     "type": "choice",
-    "prompt": "Đơn vị của nhiệt hoá hơi riêng là",
+    "prompt": "Trong hệ SI, nhiệt hoá hơi riêng được đo bằng đơn vị nào?",
     "options": [
       "J/kg.K.",
       "J.",

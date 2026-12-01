@@ -1,5 +1,5 @@
-import {semester10,semesterTopics10} from './semester10.js';
-import {semester12,semesterTopics12} from './semester12.js';
+import {semester10,semesterTopics10} from './semester10.js?v=20261201rewrite';
+import {semester12,semesterTopics12} from './semester12.js?v=20261201rewrite';
 import {references10,referenceTopics10,essays10} from './references10.js';
 import {questions12,topics12} from './questions12.js';
 import {questions as questions11,topics as topics11,parseNumeric,isCorrect} from './questions.js';
